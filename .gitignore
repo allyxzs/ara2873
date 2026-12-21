@@ -1,0 +1,10 @@
+# ARA 2873 — Time Chronicler · Ancient Festivals
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+.env
+.vscode/
+.idea/
+coverage/
+dist/
